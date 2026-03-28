@@ -1,0 +1,109 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e4eeec, #f6ffe4);
+  color: #2c3e50;
+  padding: 40px;
+}
+#h1{
+  text-align: center;
+  display:flex;
+  align-items: center;
+  margin-left: 35%;
+}
+/* Headings */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #34495e;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+/* Section Styling */
+section#api {
+  background: #ffffffcc;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  max-width: 500px;
+  margin: auto;
+}
+
+/* Button Styling */
+button {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 6px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #2ecc71;
+  transform: scale(1.05);
+}
+
+/* Joke Text */
+#joke {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #34495e;
+}
+p{
+  font-size: 1.8rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* Media Queries */
+
+/* Tablet */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  section#api {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  #joke {
+    font-size: 1rem;
+  }
+}
